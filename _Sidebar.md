@@ -1,3 +1,4 @@
 ### Chivalry Engine Wiki  
 * [Home](https://github.com/MasterGeneral156/chivalry-engine/wiki)
-* [Server Requirements](https://github.com/MasterGeneral156/chivalry-engine/wiki/Server-Requirements)
+* [Server Requirements](https://github.com/MasterGeneral156/chivalry-engine/wiki/Server-Requirements)  
+* [Client Requirements](https://github.com/MasterGeneral156/chivalry-engine/wiki/Client-Requirements)  
