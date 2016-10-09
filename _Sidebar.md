@@ -1,3 +1,3 @@
-### Chivalry Engine Wiki ###  
+### Chivalry Engine Wiki  
 * [Home](https://github.com/MasterGeneral156/chivalry-engine/wiki)
 * [Server Requirements](https://github.com/MasterGeneral156/chivalry-engine/wiki/Server-Requirements)
