@@ -1,0 +1,2 @@
+# Welcome to the Chivalry Engine Wiki!  
+This will updated as time goes on, so stay and wait! This will contain information you can use to run your game, or develop your own plugins and modifications for the engine.
