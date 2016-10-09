@@ -1,0 +1,1 @@
+The clients/users of the game don't need too much. The clients need to have Javascript enabled. Otherwise, they can use the site as fast as their own internet connection will allow them to.
