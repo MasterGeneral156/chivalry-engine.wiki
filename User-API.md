@@ -2,7 +2,7 @@
 The User API is useful when you need to interact with users directly.  
 ##Available Functions  
 [UserHasCurrency();](#userhascurrency)  
-UserGiveItem();  
+[UserGiveItem();](#usergiveitem)  
 UserTakeItem();  
 UserGiveCurrency();  
 UserEquippedItem();    
