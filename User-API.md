@@ -6,3 +6,10 @@ UserGiveItem();
 UserTakeItem();  
 UserGiveCurrency();  
 UserEquippedItem();  
+##UserHasCurrency();  
+UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.  
+The first variable being an integer, which is used as the user to test against.  
+Second variable is also an integer, which is used to test a specific currency type. Entering 1 tests against primary currency, entering 2 tests against secondary currency. Any other input here will result in the API call returning false.  
+The third variable is the minimum amount of currency to test for. Needs to be a valid integer.  
+  
+This function returns true if the user has more than or equal to the minimum currency required. Function will return false if user does not have the minimum currency, user does not exist, or attempting to test against a non-existent currency.
