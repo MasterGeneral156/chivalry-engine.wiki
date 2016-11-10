@@ -56,7 +56,7 @@ Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.
   
 Returns true if the user is in the spot specified. Returns false if not.  
 ##UserStatusSet();  
-UserStatusSet(); is a function used to set a user's infirmary or dungeon time. Can be used to both remove and add time. This function takes four variables. 
+UserStatusSet(); is a function used to set a user's infirmary or dungeon time. Can be used to both remove and add time. This function takes four variables.  
 `$api->UserStatus($var1,$var2,$var3,$var4);`  
 Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.  
