@@ -1,7 +1,7 @@
 ### The Game API  
 The Game API is useful when you need to do game actions, such as sending mail, events or announcements. 
 ##Available Functions  
-[GameAddNotification();](#gameaddnotification  
+[GameAddNotification();](#gameaddnotification)  
 [GameAddMail();](#gameaddmail)  
 [GameAddAnnouncement();](#gameaddannouncement)  
 ##GameAddNotification();  
