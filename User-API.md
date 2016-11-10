@@ -4,8 +4,8 @@ The User API is useful when you need to interact with users directly.
 [UserHasCurrency();](#userhascurrency)  
 [UserGiveItem();](#usergiveitem)  
 [UserTakeItem();](#usertakeitem)  
-UserGiveCurrency();  
-UserEquippedItem();    
+[UserGiveCurrency();](#usergivecurrency)  
+[UserEquippedItem();](#userequippeditem)    
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -29,4 +29,12 @@ The first variable is an integer, which is the user who gets effected.
 The second variable is an integer, which is the item ID you wish to take from the player.  
 The third variable is an integer, which is the quantity of the second variable you wish to take from the user.  
   
-This function returns true if the item was taken to the user, and false if it did not.
+This function returns true if the item was taken from the user, and false if it did not.  
+##UserGiveCurrency();  
+UserGiveCurrency(); is a function used to give the specified user a quantity of currency. This function takes three variables.  
+`$api->UserGiveCurrency($var1,$var2,$var3);`  
+The first variable is an integer, which is the user who gets effected.  
+The second variable is an integer, which is the currency type you wish to give to the user.  
+The third variable is an integer, which is the quantity of the currency you wish to give to the player..  
+  
+This function returns true if the currency was taken to the user, and false if it did not.
