@@ -17,7 +17,7 @@ This function returns true if the user has more than or equal to the minimum cur
 ##UserGiveItem();  
 UserGiveItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
 `$api->UserGiveItem($var1,$var2,$var3);`  
-Variable #1 - Integer. Specifies the user testing on. 
+Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Item ID.  
 Variable #3 - Integer. Quantity of Variable 2 you wish to give.   
   
@@ -25,7 +25,7 @@ This function returns true if the item was given to the user, and false if it di
 ##UserTakeItem();  
 UserTakeItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
 `$api->UserTakeItem($var1,$var2,$var3);`  
-Variable #1 - Integer. Specifies the user testing on. 
+Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Item ID.  
 Variable #3 - Integer. Quantity of Variable 2 you wish to remove.  
   
