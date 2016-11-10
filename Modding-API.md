@@ -6,4 +6,9 @@ I've tried my best to make sure all inputs through the API is sanitized and prot
 ##Basics 
 The basic file structure required for a module is simple!  
 ![Formatting for a basic module.](http://imgur.com/1VST5ju.jpg)  
-That's what's required, at minimum, for a successful module.
+That's what's required, at minimum, for a successful module.  
+  
+##Calling The API  
+Calling upon the API is very simple! Simply write:  
+`$api->`  
+Along with the function name (which you can read further along, or by checking [The API](https://github.com/MasterGeneral156/chivalry-engine/blob/master/upload/class/class_api.php) itself.
