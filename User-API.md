@@ -3,7 +3,7 @@ The User API is useful when you need to interact with users directly.
 ##Available Functions  
 [UserHasCurrency();](#userhascurrency)  
 [UserGiveItem();](#usergiveitem)  
-UserTakeItem();  
+[UserTakeItem();](#usertakeitem)  
 UserGiveCurrency();  
 UserEquippedItem();    
 ##UserHasCurrency();  
@@ -21,4 +21,12 @@ The first variable is an integer, which is the user who gets effected.
 The second variable is an integer, which is the item ID you wish to give to the player.  
 The third variable is an integer, which is the quantity of the second variable you wish to give to the user.  
   
-This function returns true if the item was given to the user, and false if it did not.
+This function returns true if the item was given to the user, and false if it did not.  
+##UserTakeItem();  
+UserTakeItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
+`$api->UserTakeItem($var1,$var2,$var3);`  
+The first variable is an integer, which is the user who gets effected.  
+The second variable is an integer, which is the item ID you wish to take from the player.  
+The third variable is an integer, which is the quantity of the second variable you wish to take from the user.  
+  
+This function returns true if the item was taken to the user, and false if it did not.
