@@ -37,4 +37,12 @@ The first variable is an integer, which is the user who gets effected.
 The second variable is an integer, which is the currency type you wish to give to the user.  
 The third variable is an integer, which is the quantity of the currency you wish to give to the player..  
   
-This function returns true if the currency was taken to the user, and false if it did not.
+This function returns true if the currency was taken to the user, and false if it did not.  
+##UserEquippedItem();  
+UserEquippedItem(); is a function used to test what the specified user has equipped in the specified slot. Optionally, you can test for if they have nothing equipped, anything equipped or a specified item equipped. This function takes three variables.  
+`$api->UserEquippedItem($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer. Equipment slot. Valid inputs are 1 (Primary), 2 (Secondary), 3 (Armor)  
+Variable #3 - Integer. Item ID to test for. Specify -1 for any item. 0 for no item, and any number above 0 for a specific weapon.  
+  
+Returns true if the user has the specified item in the specified slot. Returns false if otherwise.
