@@ -6,6 +6,8 @@ The User API is useful when you need to interact with users directly.
 [UserTakeItem();](#usertakeitem)  
 [UserGiveCurrency();](#usergivecurrency)  
 [UserEquippedItem();](#userequippeditem)    
+[UserStatus();](#userstatus)  
+[UserStatusSet();](#userstatusset)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -45,4 +47,20 @@ Variable #1 - Integer. Specifies the user testing on.
 Variable #2 - Integer. Equipment slot. Valid inputs are 1 (Primary), 2 (Secondary), 3 (Armor)  
 Variable #3 - Integer. Item ID to test for. Specify -1 for any item. 0 for no item, and any number above 0 for a specific weapon.  
   
-Returns true if the user has the specified item in the specified slot. Returns false if otherwise.
+Returns true if the user has the specified item in the specified slot. Returns false if otherwise.  
+##UserStatus();  
+UserStatus(); is a function used to test whether or the not the user specified is in the infirmary or dungeon. (Can be specified) This function takes only two variables. 
+`$api->UserStatus($var1,$var2);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.  
+  
+Returns true if the user is in the spot specified. Returns false if not.  
+##UserStatusSet();  
+UserStatusSet(); is a function used to set a user's infirmary or dungeon time. Can be used to both remove and add time. This function takes four variables. 
+`$api->UserStatus($var1,$var2,$var3,$var4);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.  
+Variable #3 - Integer. Time (in minutes) is added/removed from infirmary time. Negative number removes time.  
+Variable #4 - Text. Reason user is placed in the dungeon/infirmary.  
+  
+Returns true if the user's time is updated, false if not.
