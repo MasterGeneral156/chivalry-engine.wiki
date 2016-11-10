@@ -11,23 +11,23 @@ UserHasCurrency(); is a function to test for if the user has at least the minimu
   `$api->UserHasCurrency($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.   
 Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)  
-The third variable is the minimum amount of currency to test for. Needs to be a valid integer.  
+Variable #3 - Integer. Minimum currency the user in variable #1 has.  
   
 This function returns true if the user has more than or equal to the minimum currency required. Function will return false if user does not have the minimum currency, user does not exist, or attempting to test against a non-existent currency.  
 ##UserGiveItem();  
 UserGiveItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
 `$api->UserGiveItem($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on. 
-The second variable is an integer, which is the item ID you wish to give to the player.  
-The third variable is an integer, which is the quantity of the second variable you wish to give to the user.  
+Variable #2 - Integer. Item ID.  
+Variable #3 - Integer. Quantity of Variable 2 you wish to give.   
   
 This function returns true if the item was given to the user, and false if it did not.  
 ##UserTakeItem();  
 UserTakeItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
 `$api->UserTakeItem($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on. 
-The second variable is an integer, which is the item ID you wish to take from the player.  
-The third variable is an integer, which is the quantity of the second variable you wish to take from the user.  
+Variable #2 - Integer. Item ID.  
+Variable #3 - Integer. Quantity of Variable 2 you wish to remove.  
   
 This function returns true if the item was taken from the user, and false if it did not.  
 ##UserGiveCurrency();  
@@ -35,7 +35,7 @@ UserGiveCurrency(); is a function used to give the specified user a quantity of 
 `$api->UserGiveCurrency($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)   
-The third variable is an integer, which is the quantity of the currency you wish to give to the player..  
+Variable #3 - Integer. Amount of currency given to the user in variable 1. 
   
 This function returns true if the currency was taken to the user, and false if it did not.  
 ##UserEquippedItem();  
