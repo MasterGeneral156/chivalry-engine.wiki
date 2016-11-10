@@ -7,9 +7,9 @@ UserTakeItem();
 UserGiveCurrency();  
 UserEquippedItem();    
 ##UserHasCurrency();  
-UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.    
-`$api->UserHasCurrency($var1,$var2,$var3);`    
-The first variable being an integer, which is used as the user to test against.  
+UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
+  `$api->UserHasCurrency($var1,$var2,$var3);`  
+  The first variable being an integer, which is used as the user to test against.  
 Second variable is also an integer, which is used to test a specific currency type. Entering 1 tests against primary currency, entering 2 tests against secondary currency. Any other input here will result in the API call returning false.  
 The third variable is the minimum amount of currency to test for. Needs to be a valid integer.  
   
