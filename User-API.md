@@ -10,6 +10,7 @@ The User API is useful when you need to interact with users directly.
 [UserStatus();](#userstatus)  
 [UserStatusSet();](#userstatusset)  
 [UserMemberLevelGet();](#usermemberlevelget)  
+[UserInfoGet();](#userinfoget)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -76,9 +77,17 @@ Variable #4 - Text. Reason user is placed in the dungeon/infirmary.
 Returns true if the user's time is updated, false if not.  
 ##UserMemberLevelGet();  
 UserMemberLevelGet(); is a function used to get a user's member level. Can be used to test for all member levels or just a specific one. (Allowing a Web Dev access, but not an admin, for example) This takes two required variables, and one optional  
-`$api->MemberLevelGet($var1,$var2,$var3);`  
+`$api->UserMemberLevelGet($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Text. Member level to test for.  
 Variable #3 - Boolean. Optional. Set true to test for exact user level, or false for those above specified user level. [Default = false]     
   
 Returns true if user has the member level. False if not.  
+##UserInfoGet();  
+UserInfoGet(); is a function used to get a user's information from the user table. This function is very powerful as it allows you to return any value inside the user database table. Optionally, you may return this number as a percent. Will cause a query error, however, if the row you're looking for does not have a max. This function takes three variables, one of which is optional.  
+`$api->UserInfoGet($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Text. Data table's row to return.  
+Variable #3 - Boolean. Optional. Set true to test to return as a percent. Setting this to true while using a row that does not have a max will cause a query error. [Default = false]     
+  
+Returns the value of the data table row.    
