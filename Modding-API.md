@@ -14,4 +14,5 @@ Calling upon the API is very simple! Simply write:
 Along with the function name (which you can read further along, or by checking [The API](https://github.com/MasterGeneral156/chivalry-engine/blob/master/upload/class/class_api.php) itself.  
 ##API Categories (In-depth info inside each category)  
 [User API](https://github.com/MasterGeneral156/chivalry-engine/wiki/User-API)  
-[Game API](https://github.com/MasterGeneral156/chivalry-engine/wiki/Game-API)
+[Game API](https://github.com/MasterGeneral156/chivalry-engine/wiki/Game-API)  
+[System API](https://github.com/MasterGeneral156/chivalry-engine/wiki/System-API)
