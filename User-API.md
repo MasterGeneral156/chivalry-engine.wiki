@@ -5,6 +5,7 @@ The User API is useful when you need to interact with users directly.
 [UserGiveItem();](#usergiveitem)  
 [UserTakeItem();](#usertakeitem)  
 [UserGiveCurrency();](#usergivecurrency)  
+[UserTakeCurrency();](#usertakecurrency)  
 [UserEquippedItem();](#userequippeditem)    
 [UserStatus();](#userstatus)  
 [UserStatusSet();](#userstatusset)  
@@ -40,7 +41,15 @@ Variable #1 - Integer. Specifies the user testing on.
 Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)   
 Variable #3 - Integer. Amount of currency given to the user in variable 1. 
   
-This function returns true if the currency was taken to the user, and false if it did not.  
+This function returns true if the currency was given to the user, and false if it did not.  
+##UserTakeCurrency();  
+UserTakeCurrency(); is a function used to take a quantity of currency from the specified user. This function takes three variables.  
+`$api->UserTakeCurrency($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)   
+Variable #3 - Integer. Amount of currency taken from the user in variable 1. 
+  
+This function returns true if the currency was taken from the user, and false if it did not.  
 ##UserEquippedItem();  
 UserEquippedItem(); is a function used to test what the specified user has equipped in the specified slot. Optionally, you can test for if they have nothing equipped, anything equipped or a specified item equipped. This function takes three variables.  
 `$api->UserEquippedItem($var1,$var2,$var3);`  
