@@ -8,6 +8,7 @@ The User API is useful when you need to interact with users directly.
 [UserEquippedItem();](#userequippeditem)    
 [UserStatus();](#userstatus)  
 [UserStatusSet();](#userstatusset)  
+[UserMemberLevelGet();](#usermemberlevelget)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -63,4 +64,12 @@ Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.
 Variable #3 - Integer. Time (in minutes) is added/removed from infirmary time. Negative number removes time.  
 Variable #4 - Text. Reason user is placed in the dungeon/infirmary.  
   
-Returns true if the user's time is updated, false if not.
+Returns true if the user's time is updated, false if not.  
+##UserMemberLevelGet();  
+UserMemberLevelGet(); is a function used to get a user's member level. Can be used to test for all member levels or just a specific one. (Allowing a Web Dev access, but not an admin, for example) This takes two required variables, and one optional  
+`$api->MemberLevelGet($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Text. Member level to test for.  
+Variable #3 - Boolean. Optional. Set true to test for exact user level, or false for those above specified user level. [Default = false]     
+  
+Returns true if user has the member level. False if not.  
