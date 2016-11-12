@@ -11,6 +11,7 @@ The User API is useful when you need to interact with users directly.
 [UserStatusSet();](#userstatusset)  
 [UserMemberLevelGet();](#usermemberlevelget)  
 [UserInfoGet();](#userinfoget)  
+[UserInfoSet();](#userinfoset)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -90,4 +91,13 @@ Variable #1 - Integer. Specifies the user testing on.
 Variable #2 - Text. Data table's row to return.  
 Variable #3 - Boolean. Optional. Set true to test to return as a percent. Setting this to true while using a row that does not have a max will cause a query error. [Default = false]     
   
-Returns the value of the data table row.    
+Returns the value of the data table row. Will output an error if the API call is trying to change a private row, such as password, email, ip, etc.    
+##UserInfoSet();  
+UserInfoSet(); is a function used to set a user's information on the user table. This function is very powerful as it allows you to change any value inside the user database table. Optionally, you may update this number as a percent. Will cause a query error, however, if the row you're looking for does not have a max. This function takes four variables, one of which is optional.  
+`$api->UserInfoSet($var1,$var2,$var3,$var4);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Text. Data table's row to return.  
+Variable #3 - Integer. The number you wish to remove/add to the user's info.  
+Variable #4 - Boolean. Optional. Set true to test to return as a percent. Setting this to true while using a row that does not have a max will cause a query error. [Default = false]     
+  
+Returns true when the user's data is updated. Returns false otherwise. Will output an error if the API call is trying to change a private row, such as password, email, ip, etc.      
