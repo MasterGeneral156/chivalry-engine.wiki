@@ -12,6 +12,7 @@ The User API is useful when you need to interact with users directly.
 [UserMemberLevelGet();](#usermemberlevelget)  
 [UserInfoGet();](#userinfoget)  
 [UserInfoSet();](#userinfoset)  
+[UserHasItem();](#userhasitem)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
@@ -101,3 +102,11 @@ Variable #3 - Integer. The number you wish to remove/add to the user's info.
 Variable #4 - Boolean. Optional. Set true to test to return as a percent. Setting this to true while using a row that does not have a max will cause a query error. [Default = false]     
   
 Returns true when the user's data is updated. Returns false otherwise. Will output an error if the API call is trying to change a private row, such as password, email, ip, etc.      
+##UserHasItem();  
+UserHasItem(); is a function used to test the specified user for a quantity of an item in their inventory. This function takes three variables, one of which is optional.  
+`$api->UserGiveItem($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer. Item ID.  
+Variable #3 - Integer. Optional. Quantity of Variable 2 you wish to test for. [Default: 1]   
+  
+Returns true if the user has the item and quantity, false if they do not.  
