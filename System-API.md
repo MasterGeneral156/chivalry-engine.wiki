@@ -3,6 +3,7 @@ The User API is useful when you need to interact with users directly.
 ##Available Functions  
 [SystemReturnAPIVersion();](#systemreturnapiversion)   
 [SystemFilterInput();](#systemfilterinput)   
+[SystemLogsAdd();](#systemlogsadd)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
@@ -15,3 +16,10 @@ Variable #1 - Text. What the input is to be filtered. Accepts int, float, text, 
 Variable #2 - Input. Input to filtered according to variable #1.  
    
 This function returns filtered input.  
+##SystemLogsAdd();  
+SystemLogsAdd(); is a function used enter an entry into the main logs data table. This function accepts three variables.     
+  `$api->SystemFilterInput($var1,$var2);`   
+Variable #1 - Text. What the input is to be filtered. Accepts int, float, text, url and email.  
+Variable #2 - Input. Input to filtered according to variable #1.  
+   
+This function returns nothing.  
