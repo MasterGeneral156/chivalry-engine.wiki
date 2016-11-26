@@ -18,8 +18,9 @@ Variable #2 - Input. Input to filtered according to variable #1.
 This function returns filtered input.  
 ##SystemLogsAdd();  
 SystemLogsAdd(); is a function used enter an entry into the main logs data table. This function accepts three variables.     
-  `$api->SystemFilterInput($var1,$var2);`   
-Variable #1 - Text. What the input is to be filtered. Accepts int, float, text, url and email.  
-Variable #2 - Input. Input to filtered according to variable #1.  
+  `$api->SystemLogsAdd($var1,$var2,$var3);`   
+Variable #1 - Int. The User's ID who's attached to this log entry.  
+Variable #2 - Text. Log type. See staff panel's log page to see standardized names.  
+Variable #2 - Text. Log text. Informational text explaining log. (Ate an apple)  
    
 This function returns nothing.  
