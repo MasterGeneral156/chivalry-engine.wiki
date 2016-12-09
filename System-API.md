@@ -6,6 +6,8 @@ The User API is useful when you need to interact with users directly.
 [SystemLogsAdd();](#systemlogsadd)   
 [SystemUserIDtoName();](#systemuseridtoname)   
 [SystemUsernametoID();](#systemusernametoid)   
+[SystemItemIDtoName();](#systemitemidtoname)   
+[SystemItemNametoID();](#systemitemnametoid)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
@@ -38,3 +40,15 @@ SystemUsernameToID(); is a function used to fetch a user id from the specified u
 Variable #1 - String. The Username to return a User ID from.  
    
 This function returns false if the user does not exist. Otherwise, it returns the user's ID.  
+##SystemItemIDtoName();  
+SystemItemIDtoName(); is a function used to fetch a item name from the specified item id. This function accepts one variable.     
+  `$api->SystemItemIDtoName($var1);`   
+Variable #1 - Int. The Item ID to return a name for.  
+   
+This function returns false if the item does not exist. Otherwise, it returns the item's name.  
+##SystemItemNametoID();  
+SystemItemNametoID(); is a function used to fetch a item id from the specified item name. This function accepts one variable.     
+  `$api->SystemItemNametoID($var1);`   
+Variable #1 - String. The item name to return a item ID from.  
+   
+This function returns false if the item does not exist. Otherwise, it returns the item's ID.  
