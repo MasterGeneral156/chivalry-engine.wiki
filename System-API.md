@@ -5,6 +5,7 @@ The User API is useful when you need to interact with users directly.
 [SystemFilterInput();](#systemfilterinput)   
 [SystemLogsAdd();](#systemlogsadd)   
 [SystemUserIDtoName();](#systemuseridtoname)   
+[SystemUsernametoID();](#systemusernametoid)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
@@ -31,3 +32,9 @@ SystemUserIDtoName(); is a function used to fetch a username from the specified 
 Variable #1 - Int. The User ID to return a username for.  
    
 This function returns false if the user does not exist. Otherwise, it returns the user's name.  
+##SystemUsernameToID();  
+SystemUsernameToID(); is a function used to fetch a user id from the specified username. This function accepts one variable.     
+  `$api->SystemUsernameToID($var1);`   
+Variable #1 - String. The Username to return a User ID from.  
+   
+This function returns false if the user does not exist. Otherwise, it returns the user's ID.  
