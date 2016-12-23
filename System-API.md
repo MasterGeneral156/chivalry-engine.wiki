@@ -8,6 +8,7 @@ The User API is useful when you need to interact with users directly.
 [SystemUsernametoID();](#systemusernametoid)   
 [SystemItemIDtoName();](#systemitemidtoname)   
 [SystemItemNametoID();](#systemitemnametoid)   
+[SystemTownIDtoName();](#systemtownidtoname)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
@@ -52,3 +53,9 @@ SystemItemNametoID(); is a function used to fetch a item id from the specified i
 Variable #1 - String. The item name to return a item ID from.  
    
 This function returns false if the item does not exist. Otherwise, it returns the item's ID.  
+##SystemTownIDtoName();  
+SystemTownIDtoName(); is a function used to fetch a town's name from the specified town ID. This function accepts one variable.     
+  `$api->SystemTownIDtoName($var1);`   
+Variable #1 - Int. The town ID to return a town name for.  
+   
+This function returns false if the town does not exist. Otherwise, it returns the town's name.  
