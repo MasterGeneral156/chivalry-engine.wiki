@@ -1,1 +1,1 @@
-The Modding API is up to date as of 12/9/2016 11:48AM Eastern Time.
+The Modding API is up to date as of 12/23/2016 5:35PM Eastern Time.
