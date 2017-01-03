@@ -1,1 +1,1 @@
-The Modding API is up to date as of 12/23/2016 5:35PM Eastern Time.
+The current API version is 17.1.2.1
