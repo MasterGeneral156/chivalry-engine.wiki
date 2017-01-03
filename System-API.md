@@ -9,6 +9,9 @@ The User API is useful when you need to interact with users directly.
 [SystemItemIDtoName();](#systemitemidtoname)   
 [SystemItemNametoID();](#systemitemnametoid)   
 [SystemTownIDtoName();](#systemtownidtoname)   
+[SystemReturnTax;](#systemreturntax)   
+[SystemReturnTaxOnly;](#systemreturntaxonly)   
+[SystemCreditTax;](#systemcredittax)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
@@ -59,3 +62,25 @@ SystemTownIDtoName(); is a function used to fetch a town's name from the specifi
 Variable #1 - Int. The town ID to return a town name for.  
    
 This function returns false if the town does not exist. Otherwise, it returns the town's name.  
+##SystemReturnTax();  
+SystemReturnTax(); is a function used to return a value inputted, with a tax percentage added onto it.     
+  `$api->SystemReturnTax($var1,$var2);`   
+Variable #1 - Int. The number to add the tax percentage to.  
+Variable #2 - Int. The tax percentage to add onto the number. Optional. If left omitted, it'll fetch the tax percent of the current city the player is in. Enter 0 (Zero) to have no tax.  
+   
+This function returns the inputted number with the tax added onto it.  
+##SystemReturnTaxOnly();  
+SystemReturnTaxOnly(); is a function is just like the one before it, but it returns the value of tax added onto the inputted number. (Ex. Function would return 200, if you inputted 1000 as the number, and 20 as the tax percent)     
+  `$api->SystemReturnTaxOnly($var1,$var2);`   
+Variable #1 - Int. The number to add the tax percentage to.  
+Variable #2 - Int. The tax percentage to add onto the number. Optional. If left omitted, it'll fetch the tax percent of the current city the player is in. Enter 0 (Zero) to have no tax.  
+   
+This function returns the value of tax added onto the inputted number.  
+##SystemCreditTax();  
+SystemCreditTax(); is a function used to credit a guild with tax.     
+  `$api->SystemCreditTax($var1,$var2,$var3);`   
+Variable #1 - Int. The number to add the tax percentage to.  
+Variable #2 - Int. Currency type to credit. Valid inputs are 1 (Primary) and 2 (Secondary)  
+Variable #3 - Int. Guild to credit. Optional. If omitted, it'll select the guild ID of the current town. If 0 (zero) is entered, it'll remove the currency from the game.
+   
+This function returns nothing.  
