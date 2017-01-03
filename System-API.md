@@ -9,9 +9,9 @@ The User API is useful when you need to interact with users directly.
 [SystemItemIDtoName();](#systemitemidtoname)   
 [SystemItemNametoID();](#systemitemnametoid)   
 [SystemTownIDtoName();](#systemtownidtoname)   
-[SystemReturnTax;](#systemreturntax)   
-[SystemReturnTaxOnly;](#systemreturntaxonly)   
-[SystemCreditTax;](#systemcredittax)   
+[SystemReturnTax();](#systemreturntax)   
+[SystemReturnTaxOnly();](#systemreturntaxonly)   
+[SystemCreditTax();](#systemcredittax)   
 ##SystemReturnAPIVersion();  
 SystemReturnAPIVersion(); is a function used to return the current API version. This function takes no variables.   
   `$api->SystemReturnAPIVersion();`   
