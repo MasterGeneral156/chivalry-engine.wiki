@@ -15,4 +15,5 @@ Along with the function name (which you can read further along, or by checking [
 ##API Categories (In-depth info inside each category)  
 [User API](https://github.com/MasterGeneral156/chivalry-engine/wiki/User-API)  
 [Game API](https://github.com/MasterGeneral156/chivalry-engine/wiki/Game-API)  
-[System API](https://github.com/MasterGeneral156/chivalry-engine/wiki/System-API)
+[System API](https://github.com/MasterGeneral156/chivalry-engine/wiki/System-API)  
+[Guild API](https://github.com/MasterGeneral156/chivalry-engine/wiki/Guild-API)  
