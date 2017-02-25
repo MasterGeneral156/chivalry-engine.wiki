@@ -13,11 +13,12 @@ The User API is useful when you need to interact with users directly.
 [UserInfoGet();](#userinfoget)  
 [UserInfoSet();](#userinfoset)  
 [UserHasItem();](#userhasitem)  
+[UserInfoSetStatic();](#userinfosetstatic)  
 ##UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
   `$api->UserHasCurrency($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.   
-Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)  
+Variable #2 - Text. Currency Type. Valid inputs are Primary and Secondary  
 Variable #3 - Integer. Minimum currency the user in variable #1 has.  
   
 This function returns true if the user has more than or equal to the minimum currency required. Function will return false if user does not have the minimum currency, user does not exist, or attempting to test against a non-existent currency.  
@@ -41,7 +42,7 @@ This function returns true if the item was taken from the user, and false if it 
 UserGiveCurrency(); is a function used to give the specified user a quantity of currency. This function takes three variables.  
 `$api->UserGiveCurrency($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)   
+Variable #2 - Text. Currency Type. Valid inputs are Primary and Secondary   
 Variable #3 - Integer. Amount of currency given to the user in variable 1. 
   
 This function returns true if the currency was given to the user, and false if it did not.  
@@ -49,7 +50,7 @@ This function returns true if the currency was given to the user, and false if i
 UserTakeCurrency(); is a function used to take a quantity of currency from the specified user. This function takes three variables.  
 `$api->UserTakeCurrency($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Currency Type. Valid inputs are 1 (Primary) and 2 (Secondary)   
+Variable #2 - Integer. Currency Type. Valid inputs are Primary and Secondary   
 Variable #3 - Integer. Amount of currency taken from the user in variable 1. 
   
 This function returns true if the currency was taken from the user, and false if it did not.  
@@ -57,7 +58,7 @@ This function returns true if the currency was taken from the user, and false if
 UserEquippedItem(); is a function used to test what the specified user has equipped in the specified slot. Optionally, you can test for if they have nothing equipped, anything equipped or a specified item equipped. This function takes three variables.  
 `$api->UserEquippedItem($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Equipment slot. Valid inputs are 1 (Primary), 2 (Secondary), 3 (Armor)  
+Variable #2 - Text. Equipment slot. Valid inputs are Primary, Secondary and Armor  
 Variable #3 - Integer. Item ID to test for. Specify -1 for any item. 0 for no item, and any number above 0 for a specific weapon.  
   
 Returns true if the user has the specified item in the specified slot. Returns false if otherwise.  
@@ -65,14 +66,14 @@ Returns true if the user has the specified item in the specified slot. Returns f
 UserStatus(); is a function used to test whether or the not the user specified is in the infirmary or dungeon. (Can be specified) This function takes only two variables. 
 `$api->UserStatus($var1,$var2);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.  
+Variable #2 - Integer. Place to test for. Valid inputs are Infirmary and Dungeon.  
   
 Returns true if the user is in the spot specified. Returns false if not.  
 ##UserStatusSet();  
 UserStatusSet(); is a function used to set a user's infirmary or dungeon time. Can be used to both remove and add time. This function takes four variables.  
 `$api->UserStatus($var1,$var2,$var3,$var4);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Place to test for. 1 = Infirmary, 2 = Dungeon.  
+Variable #2 - Integer. Place to test for. Valid inputs are Infirmary and Dungeon  
 Variable #3 - Integer. Time (in minutes) is added/removed from infirmary time. Negative number removes time.  
 Variable #4 - Text. Reason user is placed in the dungeon/infirmary.  
   
@@ -110,3 +111,11 @@ Variable #2 - Integer. Item ID.
 Variable #3 - Integer. Optional. Quantity of Variable 2 you wish to test for. [Default: 1]   
   
 Returns true if the user has the item and quantity, false if they do not.  
+##UserInfoSetStatic();  
+UserInfoSetStatic(); is a function used to set a specified user's stat to a specific value. No adding/subtracting. This accepts three variables.  
+`$api->UserInfoSetStatic($var1,$var2,$var3);`  
+Variable #1 - Integer. Specifies the user testing on.  
+Variable #2 - Integer/Text. Stat to update.  
+Variable #3 - Integer. Value to set stat to.   
+  
+Returns true if the stat was updated, false if otherwise.  
