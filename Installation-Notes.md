@@ -1,5 +1,5 @@
 #Chivalry Engine Installation Notes  
-  
+This page will help you install Chivalry Engine on your website! This isn't a CPanel/PMA tutorial, you're expected to know a little bit.  
 ##Install Steps  
 1) Download your desired flavor of Chivalry Engine. As of this moment, there's two flavors. The stable releases can be found [here](https://github.com/MasterGeneral156/chivalry-engine/releases), and the development branch can be found [here](https://github.com/MasterGeneral156/chivalry-engine).  
   
