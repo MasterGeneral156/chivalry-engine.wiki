@@ -1,6 +1,6 @@
-### The User API  
+### The System API  
 The User API is useful when you need to interact with users directly.  
-##Available Functions  
+## Available Functions  
 [SystemReturnAPIVersion();](#systemreturnapiversion)   
 [SystemFilterInput();](#systemfilterinput)   
 [SystemLogsAdd();](#systemlogsadd)   
