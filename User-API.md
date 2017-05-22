@@ -66,14 +66,14 @@ Returns true if the user has the specified item in the specified slot. Returns f
 UserStatus(); is a function used to test whether or the not the user specified is in the infirmary or dungeon. (Can be specified) This function takes only two variables. 
 `$api->UserStatus($var1,$var2);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Place to test for. Valid inputs are Infirmary and Dungeon.  
+Variable #2 - Text. Place to test for. Valid inputs are Infirmary and Dungeon.  
   
 Returns true if the user is in the spot specified. Returns false if not.  
 ## UserStatusSet();  
 UserStatusSet(); is a function used to set a user's infirmary or dungeon time. Can be used to both remove and add time. This function takes four variables.  
 `$api->UserStatus($var1,$var2,$var3,$var4);`  
 Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Place to test for. Valid inputs are Infirmary and Dungeon  
+Variable #2 - Text. Place to test for. Valid inputs are Infirmary and Dungeon  
 Variable #3 - Integer. Time (in minutes) is added/removed from infirmary time. Negative number removes time.  
 Variable #4 - Text. Reason user is placed in the dungeon/infirmary.  
   
@@ -105,7 +105,7 @@ Variable #4 - Boolean. Optional. Set true to test to return as a percent. Settin
 Returns true when the user's data is updated. Returns false otherwise. Will output an error if the API call is trying to change a private row, such as password, email, ip, etc.      
 ## UserHasItem();  
 UserHasItem(); is a function used to test the specified user for a quantity of an item in their inventory. This function takes three variables, one of which is optional.  
-`$api->UserGiveItem($var1,$var2,$var3);`  
+`$api->UserHasItem($var1,$var2,$var3);`  
 Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Item ID.  
 Variable #3 - Integer. Optional. Quantity of Variable 2 you wish to test for. [Default: 1]   
