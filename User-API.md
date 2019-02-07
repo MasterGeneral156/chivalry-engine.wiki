@@ -24,15 +24,15 @@ Variable #3 - Integer. Minimum currency the user in variable #1 has.
 This function returns true if the user has more than or equal to the minimum currency required. Function will return false if user does not have the minimum currency, user does not exist, or attempting to test against a non-existent currency.  
 ## UserGiveItem();  
 UserGiveItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
-`$api->UserGiveItem($var1,$var2,$var3);`  
-Variable #1 - Integer. Specifies the user testing on.  
-Variable #2 - Integer. Item ID.  
-Variable #3 - Integer. Quantity of Variable 2 you wish to give.   
+`$api->UserGiveItem($user,$itemid,$qty);`  
+$user - Integer. Specifies the user testing on.  
+$itemid - Integer. Item ID.  
+$qty - Integer. Quantity of `$itemid` you wish to give.   
   
 This function returns true if the item was given to the user, and false if it did not.  
 ## UserTakeItem();  
 UserTakeItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
-`$api->UserTakeItem($var1,$var2,$var3);`  
+`$api->UserTakeItem($user,$itemid,$qty);`  
 Variable #1 - Integer. Specifies the user testing on.  
 Variable #2 - Integer. Item ID.  
 Variable #3 - Integer. Quantity of Variable 2 you wish to remove.  
