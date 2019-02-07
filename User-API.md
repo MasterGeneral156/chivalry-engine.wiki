@@ -16,18 +16,18 @@ The User API is useful when you need to interact with users directly.
 [UserInfoSetStatic();](#userinfosetstatic)  
 ## UserHasCurrency();  
 UserHasCurrency(); is a function to test for if the user has at least the minimum amount of currency specified. This function takes three variables.   
-  `$api->UserHasCurrency($var1,$var2,$var3);`  
-Variable #1 - Integer. Specifies the user testing on.   
-Variable #2 - Text. Currency Type. Valid inputs are Primary and Secondary  
-Variable #3 - Integer. Minimum currency the user in variable #1 has.  
+  `$api->UserHasCurrency($user,$currency,$qty);`  
+`$user` - Integer. Specifies the user testing on.   
+`$currency` - Text. Currency Type. Valid inputs are `primary` and `secondary`.  
+`$qty` - Integer. Minimum currency the user in `$currency` has.  
   
 This function returns true if the user has more than or equal to the minimum currency required. Function will return false if user does not have the minimum currency, user does not exist, or attempting to test against a non-existent currency.  
 ## UserGiveItem();  
 UserGiveItem(); is a function used to give the specified user a quantity of an item to their inventory. This function takes three variables.  
 `$api->UserGiveItem($user,$itemid,$qty);`  
-$user - Integer. Specifies the user testing on.  
-$itemid - Integer. Item ID.  
-$qty - Integer. Quantity of `$itemid` you wish to give.   
+`$user` - Integer. Specifies the user testing on.  
+`$itemid` - Integer. Item ID.  
+`$qty` - Integer. Quantity of `$itemid` you wish to give.   
   
 This function returns true if the item was given to the user, and false if it did not.  
 ## UserTakeItem();  
