@@ -1,4 +1,4 @@
-Chivalry Engine has some requirements for your server. Luckily for you, they're pretty standard for most hosts. The idea was to allow users to even host the game on free hosts, which we don't recommend, but it is possible.  
+Chivalry Engine V1 has some requirements for your server. Luckily for you, they're pretty standard for most hosts. The idea was to allow users to even host the engine on free hosts, which isn't recommend, but is possible.  
   
 **REQUIREMENTS**  
 1. Web-server with PHP Version 5.5.0 or newer.  
