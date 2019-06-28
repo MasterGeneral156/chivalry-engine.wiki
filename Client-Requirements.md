@@ -1,1 +1,4 @@
-The clients/users of the game don't need too much. The clients need to be running a modern version of their Browser of choice. According to [Bootstrap's Supported Browsers and Devices](https://getbootstrap.com/docs/4.3/getting-started/browsers-devices/), as long as the user has Internet Explorer 10 or above, they should be fine. Microsoft Edge is also supported. For more information, check the link above.
+Chivalry Engine does not require too much from the clients accessing the engine. A modern internet browser is highly recommended.  
+Chivalry Engine will have issues on Internet Explorer 9 or older. Its highly recommend that clients using Internet Explorer, use Internet Explorer 11 if they must.  
+Chivalry Engine is developed and tested using Google Chrome, which shoulder cover most Chromium-based browsers such as Opera and Edge.  
+Its also highly recommend that clients have Javascript enabled. Without it, many important features of Chivalry Engine will not function correctly.
