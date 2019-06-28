@@ -7,3 +7,4 @@
 * [Modding API](https://github.com/MasterGeneral156/chivalry-engine/wiki/Modding-API)  
 ### V2  
 * [Breaking Changes](https://github.com/MasterGeneral156/chivalry-engine/wiki/Breaking-Changes-in-V2)  
+* [Server Requirements](https://github.com/MasterGeneral156/chivalry-engine/wiki/Server-Requirements-V2)  
